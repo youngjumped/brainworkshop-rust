@@ -8,6 +8,7 @@
 /docs/
 /GLOSSARY.md
 /GLOSSARY-MAP.md
+/UI_DESIGN_SYSTEM.md
 AGENTS.md
 CLAUDE.md
 GEMINI.md
@@ -19,3 +20,4 @@ PLAN.md
 .agents/
 .codex/
 .superpowers/
+/universal-coding-experts/
